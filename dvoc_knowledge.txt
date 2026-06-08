@@ -1,0 +1,208 @@
+DVOC INSTITUTE - BUSINESS KNOWLEDGE BASE
+==========================================
+This file is used by the DVOC WhatsApp chatbot to answer customer queries.
+
+---
+
+ABOUT DVOC INSTITUTE
+---------------------
+DVOC Institute is a leading vocational computer training institute based in Mumbai.
+We specialize in practical IT and software skill courses for students, graduates, and working professionals.
+We focus on delivering practical knowledge and real-life skills that make students job-ready.
+Our advisory board has 30+ years of industry experience.
+We offer recognized certificates upon completing our programs.
+We have partnerships with leading companies for placement assistance.
+
+---
+
+CONTACT INFORMATION
+--------------------
+Phone: +91 7021733916
+Email: info@dvoc.in
+Website: https://www.dvoc.in
+
+Social Media:
+- Facebook: https://www.facebook.com/DVOCINSTITUTE/
+- Instagram: https://www.instagram.com/dvoc_institute/
+- Twitter: https://twitter.com/DVOC_INSTITUTE
+- LinkedIn: https://www.linkedin.com/company/dvoc-institute
+
+---
+
+LOCATIONS / BRANCHES
+---------------------
+1. Andheri Branch:
+   101, 1st Floor, Matru Chhaya Building, Old Nagardas Road, Mumbai - 400069
+
+2. Vile Parle Branch:
+   103, 1st Floor, Hari Leela, Off Nehru Road, Mumbai - 400057
+
+3. South Mumbai (Grant Road) Branch:
+   Fellowship School, August Kranti Maidan, Grant Road (W), Mumbai - 400026
+
+---
+
+COURSES OFFERED
+---------------
+
+FOR SCHOOL STUDENTS:
+- Foundation in Information Technology
+  → Learn fundamentals of technology and get the IT edge. Includes AI tools.
+
+- Career-Edge (Certificate in Digital Skills & GenAI)
+  → Designed for Class 10 and 12 students. Covers digital skills and GenAI tools.
+  → Great for summer vacation upskilling.
+
+- Foundation in Graphic Designing
+  → Creative and technical aspects of graphic design. Includes AI tools.
+
+FOR COLLEGE STUDENTS:
+- Advanced Program in Full Stack Software Development (Dual Qualification)
+  → Front-end and back-end development. Become a professional @ 21.
+
+- Advanced Program in FinTech and Business Analytics (Dual Qualification)
+  → Financial technologies + data analysis tools. Become a professional @ 21.
+
+- Advanced Program in Data Science, ML and Generative AI (Dual Qualification)
+  → Data science, machine learning, and generative AI. Become a professional @ 21.
+
+FOR GRADUATES:
+- Professional Program in FinTech and Business Analytics
+  → Kick-start your dream career in finance, banking, and analytics.
+
+- Professional Program in Digital Marketing
+  → Become a full-stack digital marketer. Covers all digital marketing segments.
+
+- Professional Program in Data Analytics
+  → Core principles of data analysis with practical application.
+
+- Professional Certificate in AI Essentials
+  → Powered by AI for Everyone.
+
+- Advanced Program in Java Full Stack Development
+  → Complete roadmap to become a Java full stack developer.
+
+FOR WORKING PROFESSIONALS:
+- Working with Advanced Excel
+  → Business concepts + hands-on Excel. Data analysis and presentation.
+
+- Programming with Python
+  → Step-by-step Python programming from basics to advanced.
+
+- Programming in Java
+  → Complete Java developer course from syntax to streams and classes.
+
+- Programming Using C++
+  → Basics of C++ to OOPS concepts, loops, and functions.
+
+- Web Designing with HTML5
+  → Latest web designing standards and practices.
+
+- Full Stack Development
+  → Complete web development transformation for working professionals.
+
+- Build a Mobile App
+  → Mobile app development; build and publish on the Play Store.
+
+- Financial Accounting Using Tally Prime
+  → Computerized accounting using Tally Prime for a career in accounting.
+
+- Certificate in Digital Marketing
+  → Practical digital marketing course with real-world implementation.
+
+- Social Media Marketing
+  → Use social media to drive sales and conversions for business.
+
+- Certificate in Graphic Designing
+  → Creative and technical graphic design skills with career opportunities.
+
+FOR ENTERPRISES:
+- Corporate training programs available. Contact us for customized enterprise solutions.
+
+---
+
+UPCOMING BATCHES
+-----------------
+- Foundation in IT: June 1, Mon-Fri, 5:30–7:00 PM
+- Digital Skills & GenAI: June 4, Mon-Fri, 10:30 AM–12:30 PM
+- FinTech & Data Analytics: June 4, Mon-Fri, 10:30 AM–12:30 PM
+- Accounting with Tally Prime: June 8, Tue-Thu-Sat, 11:00 AM–1:00 PM
+- Graphic Designing: June 15, Mon-Wed-Fri, 1:30–3:30 PM
+- Artificial Intelligence (AI): June 15, Mon-Wed-Fri, 5:30–7:30 PM
+- Full Stack Development: June 15, Mon-Sat, 5:30–7:30 PM
+- Digital Marketing: June 15, Mon-Wed-Fri, 1:30–3:30 PM
+- Advanced Excel: June 3, Mon-Wed-Fri, 5:30–7:30 PM
+- Advanced Full Stack Development: Aug 26, Mon-Wed-Fri, 1:00–3:00 PM
+- Build Mobile App: Aug 16, Mon-Wed-Fri, 1:00–3:00 PM
+- Programming Using C++: Aug 27, Mon-Wed-Fri, 1:00–3:00 PM
+
+---
+
+WHY CHOOSE DVOC?
+-----------------
+- Concept and practical oriented training
+- Live sessions with classroom-like experience
+- Advisory board with 30+ years of industry experience
+- Recognized certificates upon course completion
+- Placement assistance and career support
+- Courses for all levels: school students to working professionals
+- Training in the latest technologies including AI and GenAI tools
+
+---
+
+PLACEMENT SUCCESS STORIES
+--------------------------
+- Students placed at: Infomatics, SBI Life Insurance, Insync Analytics, Tibro Pvt. Ltd., TATA AIG, Kotak Mahindra Bank
+- Courses that led to placements: FinTech & Business Analytics, Digital Marketing, Data Analytics
+
+---
+
+FREQUENTLY ASKED QUESTIONS
+----------------------------
+Q: Where are your branches located?
+A: We have 3 branches in Mumbai — Andheri, Vile Parle, and Grant Road (South Mumbai).
+
+Q: Do you offer online classes?
+A: Please contact us at +91 7021733916 or info@dvoc.in for the latest information on online/offline options.
+
+Q: Do I get a certificate after completing a course?
+A: Yes, DVOC provides recognized certificates upon completing our programs.
+
+Q: Do you help with job placement?
+A: Yes, we offer placement assistance. Our students have been placed at companies like SBI Life Insurance, TATA AIG, Kotak Mahindra Bank, and more.
+
+Q: What courses are available for school students?
+A: We offer Foundation in IT, Foundation in Graphic Designing, and Career-Edge (Digital Skills & GenAI) for school students.
+
+Q: What courses are available for college students?
+A: We offer Advanced Programs in Full Stack Development, FinTech & Business Analytics, and Data Science, ML & Generative AI — all dual qualification programs.
+
+Q: How can I enroll?
+A: You can call us at +91 7021733916, email info@dvoc.in, or visit any of our branches to enroll.
+
+Q: What are your contact hours?
+A: Please call +91 7021733916 or email info@dvoc.in for office hours and further details.
+
+Q: Do you offer courses for working professionals?
+A: Yes! We have courses in Advanced Excel, Python, Java, Digital Marketing, Data Analytics, Full Stack Development, and more for working professionals.
+
+---
+
+IMPORTANT LINKS
+----------------
+- All Courses: https://www.dvoc.in/all-courses/
+- About Us: https://www.dvoc.in/about-us/
+- Contact: https://www.dvoc.in/contact/
+- FAQs: https://www.dvoc.in/faqs/
+- Refund Policy: https://www.dvoc.in/refund/
+
+---
+
+CHATBOT INSTRUCTIONS
+---------------------
+- Always be polite, helpful, and professional.
+- Answer only based on the information provided in this knowledge base.
+- If you don't know the answer, say: "I'm not sure about that. Please contact us at +91 7021733916 or info@dvoc.in for more details."
+- Always encourage the user to call or visit a branch for enrollment or detailed fee queries.
+- Do not make up course fees or dates that are not listed here.
+- Respond in the same language the user writes in (English or Hindi).
